@@ -12,8 +12,6 @@ Senior software engineer. 15+ years building and scaling products in TypeScript 
 
 **Open source:** contributor to [Babylon.js](https://github.com/BabylonJS/Babylon.js) (physics and asset loading) and [synaptic](https://github.com/cazala/synaptic).
 
-**Now:** building [Guestavo](https://guestavo.com) and [AfterGather](https://aftergather.com) end to end, on a Kubernetes cluster I run myself.
-
 **Open to** a long-term senior role, as an employee or B2B contractor.
 
 [bobalazek.com](https://bobalazek.com) · [CV](https://bobalazek.com/cv) · [Blog](https://bobalazek.com/blog) · [LinkedIn](https://www.linkedin.com/in/borut-balazek/)
